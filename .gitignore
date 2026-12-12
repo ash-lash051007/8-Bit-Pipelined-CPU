@@ -1,0 +1,19 @@
+# Vivado generated
+vivado/*.cache/
+vivado/*.hw/
+vivado/*.ip_user_files/
+vivado/*.sim/
+vivado/*.runs/
+vivado/*.gen/
+vivado/*.srcs/
+*.jou
+*.log
+*.str
+.Xil/
+*.wdb
+*.vcd
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
